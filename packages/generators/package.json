@@ -14,10 +14,10 @@
     "fast-xml-parser": "^5.12.1",
     "node-fetch": "^3.3.2",
     "sharp": "^0.35.6",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "typescript": "^6.0.3"
   }
 }
