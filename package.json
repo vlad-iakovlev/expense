@@ -22,7 +22,7 @@
     "start:server": "npm run start --workspace @expense/server"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "^6.1.2",
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "@types/node": "^24.19.5",
     "@vlad-iakovlev/eslint-config": "^2.0.1",
     "eslint": "^10.17.0",
