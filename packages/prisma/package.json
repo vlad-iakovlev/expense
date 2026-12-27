@@ -11,7 +11,7 @@
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
-    "prisma": "^7.10.1"
+    "prisma": "^8.0.1"
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
