@@ -187,7 +187,8 @@ const setStateFromBrowserStorageReducer: React.Reducer<
     ),
     syncingTransaction: getEmptyTransaction(),
     lastTransactionId: storedState.lastTransactionId,
-    isSyncing: false,
+    // Sync started before the tab was hidden can still be in progress
+    isSyncing: state.isSyncing,
     syncedAt: storedState.syncedAt ? new Date(storedState.syncedAt) : null,
   }
 }
